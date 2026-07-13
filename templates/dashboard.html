@@ -1,0 +1,63 @@
+{% extends 'base.html' %}
+
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+
+<h2 class="fw-bold mb-4">
+Welcome, {{ user.username }} 👋
+</h2>
+
+<div class="row">
+
+<div class="col-md-4">
+
+<div class="card shadow p-4">
+
+<h5>Total Projects</h5>
+
+<h1>{{ total_projects }}</h1>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card shadow p-4">
+
+<h5>Total Tasks</h5>
+
+<h1>{{ total_tasks }}</h1>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card shadow p-4">
+
+<h5>Completed</h5>
+
+<h1>{{ completed_tasks }}</h1>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="mt-5">
+
+<a href="{% url 'projects' %}" class="btn btn-primary">
+View Projects
+</a>
+
+<a href="{% url 'create_project' %}" class="btn btn-success">
+Create Project
+</a>
+
+</div>
+
+{% endblock %}
